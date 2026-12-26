@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil | Web Developer & Landing Page Specialist</title>
+  <style>
+    :root { --bg: #0b1120; --card: #131c31; --text: #f8fafc; --muted: #94a3b8; --accent: #22c55e; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { max-width: 900px; margin: 0 auto; padding: 48px 20px; }
+    .badge { display: inline-block; padding: 6px 12px; border-radius: 999px; background: rgba(34,197,94,0.14); color: #86efac; font-size: 14px; font-weight: 600; }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 16px 0 12px; }
+    p.lead { color: var(--muted); font-size: 1.05rem; max-width: 680px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .btn { padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 700; display: inline-block; }
+    .btn-primary { background: var(--accent); color: #052e16; }
+    .btn-secondary { border: 1px solid #334155; color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 36px; }
+    .card { background: var(--card); border: 1px solid #1e293b; border-radius: 14px; padding: 20px; }
+    .card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .demo-box { margin-top: 36px; background: var(--card); border: 1px dashed #334155; border-radius: 14px; padding: 22px; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Available for Freelance Projects</span>
+    <h1>Nikhil — Fast, mobile-first websites jo leads laati hain</h1>
+    <p class="lead">
+      Main coaching institutes, gyms, local businesses aur creators ke liye clean landing pages banata hoon — taaki visitors aasani se WhatsApp inquiry aur bookings karein.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Nikhil%2C%20mujhe%20website%20ke%20baare%20mein%20baat%20karni%20hai." target="_blank">WhatsApp Par Baat Karein</a>
+      <a class="btn btn-secondary" href="https://www.linkedin.com/in/your-profile" target="_blank">LinkedIn Profile</a>
+    </div>
+
+    <section class="grid" aria-label="Services">
+      <article class="card">
+        <h3>Business Landing Page</h3>
+        <p>Services, trust proof, FAQs aur direct WhatsApp lead button ke saath single-page site.</p>
+      </article>
+      <article class="card">
+        <h3>Mobile & Speed Fix</h3>
+        <p>Purani ya slow website ko phones par fast, readable aur conversion-ready banana.</p>
+      </article>
+      <article class="card">
+        <h3>Free Demo First</h3>
+        <p>Pehle ek rough layout dekhein; direction pasand aaye tabhi final build shuru karein.</p>
+      </article>
+    </section>
+
+    <section class="demo-box">
+      <h3 style="margin-top:0;">Sample Demo Ideas (Next Build)</h3>
+      <p style="margin:0; color:var(--muted);">
+        1. <strong>Coaching / Academy Page</strong> (batches, fees inquiry, results) · 2. <strong>Gym / Fitness Studio</strong> (trial pass form, timings) · 3. <strong>Affiliate Comparison Card</strong> (side-by-side product picks).
+      </p>
+    </section>
+  </main>
+</body>
+</html>
